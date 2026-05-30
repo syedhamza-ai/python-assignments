@@ -1,4 +1,3 @@
-
 class Employee:
     def __init__(self, emp_id, name):
         self.id = emp_id
@@ -68,6 +67,7 @@ class Contractor(Employee):
 emp1 = FullTimeEmployee(101, "Ali", 50000, 10000)
 emp2 = PartTimeEmployee(102, "Hamza", 500, 40)
 emp3 = Contractor(103, "Ahmed", 3000, 20)
+
 
 
 print(emp1.get_info())
